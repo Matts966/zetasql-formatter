@@ -104,9 +104,9 @@ def zetasql_deps_step_2(
             http_archive(
                 name = "com_google_absl",
                 # Commit from 2022-01-19
-                url = "https://github.com/abseil/abseil-cpp/archive/fbbb5865a562c9a9167d71c1cf56b82025a8f065.tar.gz",
-                sha256 = "18aadf5b16743399d37e3d2880c181f57ef0d0cef8ed6086f53fd254c8cff6c2",
-                strip_prefix = "abseil-cpp-fbbb5865a562c9a9167d71c1cf56b82025a8f065",
+                url = "https://github.com/abseil/abseil-cpp/archive/f99417bab9d93329b2304348bb7cb599749299ae.tar.gz",
+                sha256 = "75fe16ef69ad0bdab94c4cd7471d982bd03382e672c5f0de0c0c375fe63bba09",
+                strip_prefix = "abseil-cpp-f99417bab9d93329b2304348bb7cb599749299ae",
             )
 
         # required by many python libraries
