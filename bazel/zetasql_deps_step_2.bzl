@@ -327,10 +327,10 @@ py_library(
             http_archive(
                 name = "com_googlesource_code_re2",
                 urls = [
-                    "https://github.com/google/re2/archive/e8cb5ecb8ee1066611aa937a42fa10514edf30fb.tar.gz",
+                    "https://github.com/google/re2/archive/f8d59480c652c6ced3de7de5a54f43769c6feb1a.tar.gz",
                 ],
-                sha256 = "c5f46950cdf33175f0668f454d9b6b4fe1b5a71ffd9283213e77fb04461af099",
-                strip_prefix = "re2-e8cb5ecb8ee1066611aa937a42fa10514edf30fb",
+                sha256 = "de56e7730fa8aa2a6a14419011ab1dc9c194e492cba702c07867b30d0198a6db",
+                strip_prefix = "re2-f8d59480c652c6ced3de7de5a54f43769c6feb1a",
             )
 
         # Jinja2.
