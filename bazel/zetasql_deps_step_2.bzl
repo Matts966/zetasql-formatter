@@ -187,9 +187,9 @@ py_library(
             http_archive(
                 name = "com_google_riegeli",
                 # Commit from 2022-02-16
-                url = "https://github.com/google/riegeli/archive/934428f44a6d120cb6c065315c788aa3a1be6b66.tar.gz",
-                sha256 = "a54dafa634db87723db106bc44ef365b1b442d8862aafbeb5f1d2e922049e587",
-                strip_prefix = "riegeli-934428f44a6d120cb6c065315c788aa3a1be6b66",
+                url = "https://github.com/google/riegeli/archive/7a3e1cdbf130a6a208cdaf1fb2f5e4b5c9c7b16f.tar.gz",
+                sha256 = "175224f108b848477272f001dd1eb3385de663c589ead5a41cf482e3bf66860c",
+                strip_prefix = "riegeli-7a3e1cdbf130a6a208cdaf1fb2f5e4b5c9c7b16f",
             )
     if evaluator_deps:
         # Differential Privacy
