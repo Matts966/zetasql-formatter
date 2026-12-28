@@ -75,9 +75,9 @@ def zetasql_deps_step_2(
             #    echo strip_prefix = \"${PREFIX}${COMMIT}\",
             http_archive(
                 name = "com_google_googleapis",
-                url = "https://github.com/googleapis/googleapis/archive/2f9af297c84c55c8b871ba4495e01ade42476c92.tar.gz",
-                sha256 = "5bb6b0253ccf64b53d6c7249625a7e3f6c3bc6402abd52d3778bfa48258703a0",
-                strip_prefix = "googleapis-2f9af297c84c55c8b871ba4495e01ade42476c92",
+                url = "https://github.com/googleapis/googleapis/archive/c103646a1383cfaedcf3c4c8aa6a33f6c5b27bf5.tar.gz",
+                sha256 = "cb13c72ea0fe0644b3c76a805d241c40ca662cb3ce8a5ca9fc0e0d929d6c6f2b",
+                strip_prefix = "googleapis-c103646a1383cfaedcf3c4c8aa6a33f6c5b27bf5",
             )
 
         # Abseil
