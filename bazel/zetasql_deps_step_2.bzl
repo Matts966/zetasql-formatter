@@ -218,10 +218,10 @@ py_library(
                 name = "boringssl",
                 # Commit from 2021-11-01
                 urls = [
-                    "https://github.com/google/boringssl/archive/4fb158925f7753d80fb858cb0239dff893ef9f15.tar.gz",
+                    "https://github.com/google/boringssl/archive/698c3e8957d90731def1633e5ffe3445385e04d4.tar.gz",
                 ],
-                sha256 = "e168777eb0fc14ea5a65749a2f53c095935a6ea65f38899a289808fb0c221dc4",
-                strip_prefix = "boringssl-4fb158925f7753d80fb858cb0239dff893ef9f15",
+                sha256 = "46cc8dfdc11a8134794d8277ddeb987127fb681518cae383cc29d37f84420a4b",
+                strip_prefix = "boringssl-698c3e8957d90731def1633e5ffe3445385e04d4",
             )
 
         # Farmhash
